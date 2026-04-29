@@ -1,0 +1,10 @@
+# デフォルトで全て無視 (個人セッション・履歴・キャッシュ等の漏洩防止)
+/*
+
+# 管理対象のみ明示的に許可
+!/agents/
+!/skills/
+!/CLAUDE.md
+!/README.md
+!/.gitignore
+!/LICENSE
