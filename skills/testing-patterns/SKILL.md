@@ -111,9 +111,9 @@ test('ユーザは有効なカートでチェックアウトできる', async ()
 ```ts
 // ❌ 内部実装に結合
 test('checkout は paymentService.process を呼ぶ', async () => {
-  const mockPayment = jest.mock(paymentService)
+  const processSpy = jest.spyOn(paymentService, 'process')
   await checkout(cart, payment)
-  expect(mockPayment.process).toHaveBeenCalledWith(cart.total)
+  expect(processSpy).toHaveBeenCalledWith(cart.total)
 })
 ```
 
