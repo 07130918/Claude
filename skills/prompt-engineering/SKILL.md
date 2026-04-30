@@ -1,6 +1,6 @@
 ---
 name: prompt-engineering
-description: Use this skill when you writing commands, hooks, skills for Agent, or prompts for sub agents or any other LLM interaction, including optimizing prompts, improving LLM outputs, or designing production prompt templates.
+description: agent 向けプロンプト (skill / subagent / CLAUDE.md セクション / コード生成プロンプト) を書く時の指針。Anthropic 公式ベストプラクティス + N=28,000 説得研究に基づく。プロンプトの新規作成・最適化・LLM 出力改善・本番テンプレート設計時に参照する。
 ---
 
 # Prompt Engineering for Agents
