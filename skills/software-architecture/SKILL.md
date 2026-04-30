@@ -1,6 +1,6 @@
 ---
 name: software-architecture
-description: software-architecture 品質重視のソフトウェアアーキテクチャ指針 Clean Architecture / DDD 原則、RBAC・マルチテナントパターン、Deep Module 設計、アーキテクチャ語彙 (Module / Interface / Seam / Adapter / Depth / Leverage / Locality)、shallow モジュール群を deepen するワークフロー。コード設計・アーキテクチャ分析・リファクタリング時に参照する。
+description: 品質重視のソフトウェアアーキテクチャ指針。 Clean Architecture / DDD 原則、RBAC・マルチテナントパターン、Deep Module 設計、アーキテクチャ語彙 (Module / Interface / Seam / Adapter / Depth / Leverage / Locality)、shallow モジュール群を deepen するワークフロー。コード設計・アーキテクチャ分析・リファクタリング時に参照する。
 ---
 
 # Software Architecture Development Skill
